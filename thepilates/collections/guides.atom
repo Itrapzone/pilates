@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thepilatesclass.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thepilatesclass.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thepilatesclass.com/collections/guides.atom"/>
+  <title>The Pilates Class</title>
+  <updated>2024-04-16T18:20:34-07:00</updated>
+  <author>
+    <name>The Pilates Class</name>
+  </author>
+  <entry>
+    <id>https://thepilatesclass.com/products/6795519033530</id>
+    <published>2024-04-16T18:20:34-07:00</published>
+    <updated>2024-04-16T18:20:34-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://thepilatesclass.com/products/nourish-me"/>
+    <title>Nourish Me by Jacqui Kingswell</title>
+    <s:type></s:type>
+    <s:vendor>The Pilates Class</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0270/3065/0923/products/Untitled-4_b139a2ea-68aa-4260-bf28-f610e9d4b0b4.jpg?v=1652059376"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Pilates Class<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            30.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Nourish Me is a downloadable 30 day nutritional ebook created by Jacqui Kingswell, co-founder of The Pilates Class. Food is an essential part of Jacqui’s routine, not only in how it serves her body and mind but also in how it brings so much joy to her day-to-day life. Jacqui has partnered with UK qualified nutritionist, Lola Ross to provide nutritional guidance and inspiration throughout this e-book. Lola believes the food we eat contributes to making us look and feel energized, balanced and vibrant. <br></p>
+<p>This guide offers 50 of Jacqui's personal recipes that are so delicious and mouth-watering that you will be craving them for years to come. By adding these nutrient dense, simple recipes into you repertoire, or following the 30 day guide, you will see an improvement in your overall mental and physical health. Nourish Me recipes are vegetarian but are completely customizable and inclusive for all with protein options and vegan substitutes for all recipes. Within the 100+ pages you will also be provided with valuable nutritional information such as supplement support, the importance of hydration, ketogenic and healthy weight loss guidance, sustainable practices and much more. Jacqui created these recipes so you will feel happy, nourished and fulfilled with the foods you create, setting a new standard for your body and what it deserves.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>guides</s:tag>
+    <s:tag>nutrition</s:tag>
+    <s:variant>
+      <id>https://thepilatesclass.com/products/6795519033530</id>
+      <title>Default Title</title>
+      <s:price currency="USD">30.00</s:price>
+      <s:sku>TPC200-004</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thepilatesclass.com/products/7042544730298</id>
+    <published>2024-04-16T18:19:59-07:00</published>
+    <updated>2024-04-16T18:19:59-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://thepilatesclass.com/products/snacks-and-smoothies-guide"/>
+    <title>Energize Me by Jacqui Kingswell</title>
+    <s:type></s:type>
+    <s:vendor>The Pilates Class</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0270/3065/0923/products/Untitled-3_4c865c89-7694-4280-be3c-d0c7ce8c12e1.jpg?v=1652059241"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Pilates Class<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            15.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1" class="p1">Energize me is a downloadable snacks and smoothies guide that provides healthy, home made options that can fuel your body on the go!</p>
+<p data-mce-fragment="1" class="p2">Whether you live in the kitchen or rarely have time for a visit, these recipes are fun and easy to add into your regular repertoire.</p>
+<p data-mce-fragment="1" class="p1">Our nourish me guide included amazing, substantial and nutrient dense recipes but a large part of my daily diet and routine includes delicious, quick, healthy snacks or smoothies.</p>
+<p data-mce-fragment="1" class="p1">With 18 snacks and 8 smoothie recipes, this guide is perfect to pair with your pilates routine and give you an extra boost of energy!</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>guides</s:tag>
+    <s:tag>nutrition</s:tag>
+    <s:variant>
+      <id>https://thepilatesclass.com/products/7042544730298</id>
+      <title>Default Title</title>
+      <s:price currency="USD">15.00</s:price>
+      <s:sku>TPC200-005</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thepilatesclass.com/products/7360762347706</id>
+    <published>2024-04-16T18:19:37-07:00</published>
+    <updated>2024-04-16T18:19:37-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://thepilatesclass.com/products/replenish-me"/>
+    <title>Replenish Me by Jacqui Kingswell &amp; Devin Brugman</title>
+    <s:type></s:type>
+    <s:vendor>The Pilates Class</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0270/3065/0923/products/Repenish-Me-final_Page_01.jpg?v=1681173228"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Pilates Class<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            20.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="utf-8">
+<div dir="auto" processed="true">Introducing<span> </span><span class="il">Replenish</span><span> </span><span class="il">Me</span>! Our third downloadable recipe guide! Jacqui has creatively partnered with one of her close friends, Devin Brugman, to inspire, nourish and nurture your meals from morning to night. </div>
+<div dir="auto" processed="true"><br></div>
+<div dir="auto" processed="true">
+<span class="il">Replenish</span><span> </span><span class="il">Me</span><span> </span>is an accumulation of feel-good recipes that are fun to cook, delicious to eat and perfect for sharing. From weekly go-to meals and indulgent treats to quick snacks and dinner party showstoppers, we’ve got you covered! The guide also contains Jacqui and Devin’s tips on hosting, cooking their recipes and feeding your mind, body and soul.</div>
+<div dir="auto" processed="true"><br></div>
+<div dir="auto" processed="true">Containing 30 nutrient dense recipes, Jacqui and Devin have designed<span> </span><span class="il">Replenish</span><span> </span><span class="il">Me</span><span> </span>for you to enjoy the cooking process and nourish yourself and your loved ones with a home cooked meal.</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thepilatesclass.com/products/7360762347706</id>
+      <title>Default Title</title>
+      <s:price currency="USD">20.00</s:price>
+      <s:sku>TPC200-007</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thepilatesclass.com/products/7335520927930</id>
+    <published>2023-02-21T12:43:19-08:00</published>
+    <updated>2023-02-21T12:43:19-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://thepilatesclass.com/products/jacquis-12-week-bootcamp"/>
+    <title>Jacqui&apos;s TPC Bootcamp (Members Only)</title>
+    <s:type></s:type>
+    <s:vendor>The Pilates Class</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0270/3065/0923/products/12weekguideteaser4_Page_01.jpg?v=1677526896"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Pilates Class<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Introducing Jacqui's ‘TPC Bootcamp’ – A downloadable 12 Week Guide designed to transform both your body and mind. </p>
+<p>Jacqui has crafted this program to be suitable for every ‘body’, so, whether you’re a seasoned Pilates pro or new to the practice, this guide is for you. It contains all of Jacqui’s tips and tricks to finally see that transformation you’ve been wanting, making it perfect for the lead up to birthdays, wedding days, or simply preparing for summer.</p>
+<p>This guide is one of the most transformative practices that you can do for both your mind and body, helping you to create sustainable and lasting change. It’ll teach you life practices that you can implement, not only on the mat, but also in your everyday life so that you feel confident, strong and in tune with yourself and your body.</p>
+<p>Above all, the most important thing Jacqui will teach you in this guide is how to listen to your body with ‘The Pilates Class Method’ in order to create healthy habits for these 12 weeks and beyond. Get ready to become the best version of yourself!<br><br>Note: this item is final sale &amp; you will need to have an active TPC subscription account in order to access the classes in this guide.<br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>fitness</s:tag>
+    <s:tag>guides</s:tag>
+    <s:variant>
+      <id>https://thepilatesclass.com/products/7335520927930</id>
+      <title>Default Title</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku>TPC200-006</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
